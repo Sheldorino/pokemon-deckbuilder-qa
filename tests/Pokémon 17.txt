@@ -1,0 +1,31 @@
+Pokémon: 17
+4 Zorua de N JTG 97
+4 Zoroark-ex de N JTG 98
+2 Fortusimia TWM 95
+2 Pêchaminus-ex SFA 39
+2 Zekrom de N ASC 155
+1 Favianos-ex ASC 142
+1 Miaouss-ex POR 62
+1 Rozbouton ASC 16
+
+Dresseur: 35
+4 Détermination de Lilie MEG 119
+3 Ordres du Boss MEG 114
+1 Art Secret de Jeannine PRE 112
+1 Entraînement de Karatéka JTG 143
+1 Juge POR 76
+1 Cyano SSP 170
+4 PP Plus de N JTG 153
+4 Hyper Ball MEG 131
+4 Poffin Copain-Copain TEF 144
+2 Poké Registre POR 81
+2 Civière Nocturne ASC 196
+1 Boîte à Secrets TWM 163
+1 Carton Rouge Spécial CRI 82
+2 Mochi de Servitude PRE 95
+2 Tour d'Observation de la Team Rocket DRI 180
+1 Palais de N JTG 152
+1 Montagne Gravité SSP 177
+
+Énergie: 8
+8 Énergie Obscurité MEE 15

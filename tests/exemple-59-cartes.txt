@@ -1,0 +1,23 @@
+# Exemple : 59 cartes.
+# Les codes d'extension en fin de ligne (ex. "MEG 51") sont acceptés et ignorés.
+# date: 2026-12-14
+# expect: WRONG_DECK_SIZE
+
+Pokémon: 16
+4 Nosferapti de la Team Rocket
+3 Nosferalto de la Team Rocket
+4 Magnéti
+3 Magnéton
+2 Magnézone
+
+Dresseur: 24
+4 Recherches Professorales
+4 Hyper Ball
+3 Ordres du Boss
+4 Super Ball
+4 Potion
+4 Échange
+1 Master Ball
+
+Énergie: 20
+19 Énergie Électrique

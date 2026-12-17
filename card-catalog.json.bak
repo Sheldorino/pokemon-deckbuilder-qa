@@ -1,0 +1,256 @@
+[
+  {
+    "name": "Nosferapti de la Team Rocket",
+    "category": "basic_pokemon",
+    "stage": "Basic",
+    "regulationMark": "I"
+  },
+  {
+    "name": "Nosferalto de la Team Rocket",
+    "category": "evolution",
+    "stage": "Stage 1",
+    "evolvesFrom": "Nosferapti de la Team Rocket",
+    "regulationMark": "I"
+  },
+  {
+    "name": "Magnéti",
+    "category": "basic_pokemon",
+    "stage": "Basic"
+  },
+  {
+    "name": "Magnéton",
+    "category": "evolution",
+    "stage": "Stage 1",
+    "evolvesFrom": "Magnéti"
+  },
+  {
+    "name": "Magnézone",
+    "category": "evolution",
+    "stage": "Stage 2",
+    "evolvesFrom": "Magnéton",
+    "regulationMark": "F"
+  },
+  {
+    "name": "Recherches Professorales",
+    "category": "trainer",
+    "regulationMark": "D"
+  },
+  {
+    "name": "Hyper Ball",
+    "category": "trainer",
+    "regulationMark": "I"
+  },
+  {
+    "name": "Ordres du Boss",
+    "category": "trainer",
+    "regulationMark": "D"
+  },
+  {
+    "name": "Super Ball",
+    "category": "trainer",
+    "regulationMark": "G"
+  },
+  {
+    "name": "Potion",
+    "category": "trainer",
+    "regulationMark": "G"
+  },
+  {
+    "name": "Échange",
+    "category": "trainer",
+    "regulationMark": "G"
+  },
+  {
+    "name": "Master Ball",
+    "category": "trainer",
+    "regulationMark": "H"
+  },
+  {
+    "name": "Énergie Électrique",
+    "category": "basic_energy"
+  },
+  {
+    "name": "Zorua de N",
+    "category": "basic_pokemon",
+    "stage": "Basic",
+    "regulationMark": "I",
+    "setCode": "JTG",
+    "number": "97"
+  },
+  {
+    "name": "Zoroark-ex de N",
+    "category": "evolution",
+    "stage": "Stage 1",
+    "evolvesFrom": "Zorua de N",
+    "regulationMark": "I",
+    "setCode": "JTG",
+    "number": "98"
+  },
+  {
+    "name": "Fortusimia",
+    "category": "basic_pokemon",
+    "stage": "Basic",
+    "regulationMark": "H",
+    "setCode": "TWM",
+    "number": "95"
+  },
+  {
+    "name": "Pêchaminus-ex",
+    "category": "basic_pokemon",
+    "stage": "Basic",
+    "regulationMark": "H",
+    "setCode": "SFA",
+    "number": "39"
+  },
+  {
+    "name": "Zekrom de N",
+    "category": "basic_pokemon",
+    "stage": "Basic",
+    "regulationMark": "I",
+    "setCode": "ASC",
+    "number": "155"
+  },
+  {
+    "name": "Favianos-ex",
+    "category": "basic_pokemon",
+    "stage": "Basic",
+    "regulationMark": "H",
+    "setCode": "ASC",
+    "number": "142"
+  },
+  {
+    "name": "Miaouss-ex",
+    "category": "basic_pokemon",
+    "stage": "Basic",
+    "regulationMark": "J",
+    "setCode": "POR",
+    "number": "62"
+  },
+  {
+    "name": "Rozbouton",
+    "category": "basic_pokemon",
+    "stage": "Basic",
+    "regulationMark": "H",
+    "setCode": "ASC",
+    "number": "16"
+  },
+  {
+    "name": "Détermination de Lilie",
+    "category": "trainer",
+    "regulationMark": "I",
+    "setCode": "MEG",
+    "number": "119"
+  },
+  {
+    "name": "Ordres du Boss",
+    "category": "trainer",
+    "regulationMark": "I",
+    "setCode": "MEG",
+    "number": "114"
+  },
+  {
+    "name": "Art Secret de Jeannine",
+    "category": "trainer",
+    "regulationMark": "H",
+    "setCode": "PRE",
+    "number": "112"
+  },
+  {
+    "name": "Entraînement de Karatéka",
+    "category": "trainer",
+    "regulationMark": "H",
+    "setCode": "JTG",
+    "number": "143"
+  },
+  {
+    "name": "Juge",
+    "category": "trainer",
+    "regulationMark": "J",
+    "setCode": "POR",
+    "number": "76"
+  },
+  {
+    "name": "Cyano",
+    "category": "trainer",
+    "regulationMark": "H",
+    "setCode": "SSP",
+    "number": "170"
+  },
+  {
+    "name": "PP Plus de N",
+    "category": "trainer",
+    "regulationMark": "I",
+    "setCode": "JTG",
+    "number": "153"
+  },
+  {
+    "name": "Hyper Ball",
+    "category": "trainer",
+    "regulationMark": "I",
+    "setCode": "MEG",
+    "number": "131"
+  },
+  {
+    "name": "Poffin Copain-Copain",
+    "category": "trainer",
+    "regulationMark": "H",
+    "setCode": "TEF",
+    "number": "144"
+  },
+  {
+    "name": "Poké Registre",
+    "category": "trainer",
+    "regulationMark": "J",
+    "setCode": "POR",
+    "number": "81"
+  },
+  {
+    "name": "Civière Nocturne",
+    "category": "trainer",
+    "regulationMark": "H",
+    "setCode": "ASC",
+    "number": "196"
+  },
+  {
+    "name": "Boîte à Secrets",
+    "category": "trainer",
+    "regulationMark": "H",
+    "setCode": "TWM",
+    "number": "163"
+  },
+  {
+    "name": "Carton Rouge Spécial",
+    "category": "trainer",
+    "regulationMark": "J",
+    "setCode": "CRI",
+    "number": "82"
+  },
+  {
+    "name": "Mochi de Servitude",
+    "category": "trainer",
+    "regulationMark": "H",
+    "setCode": "PRE",
+    "number": "95"
+  },
+  {
+    "name": "Tour d'Observation de la Team Rocket",
+    "category": "trainer",
+    "regulationMark": "I",
+    "setCode": "DRI",
+    "number": "180"
+  },
+  {
+    "name": "Palais de N",
+    "category": "trainer",
+    "regulationMark": "I",
+    "setCode": "JTG",
+    "number": "152"
+  },
+  {
+    "name": "Montagne Gravité",
+    "category": "trainer",
+    "regulationMark": "H",
+    "setCode": "SSP",
+    "number": "177"
+  }
+]

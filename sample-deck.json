@@ -1,0 +1,18 @@
+{
+  "name": "Deck Électrique (exemple)",
+  "cards": [
+    { "name": "Nosferapti de la Team Rocket", "category": "basic_pokemon", "stage": "Basic", "regulationMark": "I", "quantity": 4 },
+    { "name": "Nosferalto de la Team Rocket", "category": "evolution", "stage": "Stage 1", "evolvesFrom": "Nosferapti de la Team Rocket", "regulationMark": "I", "quantity": 3 },
+    { "name": "Magnéti", "category": "basic_pokemon", "stage": "Basic", "regulationMark": "H", "quantity": 4 },
+    { "name": "Magnéton", "category": "evolution", "stage": "Stage 1", "evolvesFrom": "Magnéti", "regulationMark": "H", "quantity": 3 },
+    { "name": "Magnézone", "category": "evolution", "stage": "Stage 2", "evolvesFrom": "Magnéton", "regulationMark": "H", "quantity": 2 },
+    { "name": "Recherches Professorales", "category": "trainer", "regulationMark": "G", "quantity": 4 },
+    { "name": "Hyper Ball", "category": "trainer", "regulationMark": "G", "quantity": 4 },
+    { "name": "Ordres du Boss", "category": "trainer", "regulationMark": "H", "quantity": 3 },
+    { "name": "Super Ball", "category": "trainer", "regulationMark": "J", "quantity": 4 },
+    { "name": "Potion", "category": "trainer", "regulationMark": "I", "quantity": 4 },
+    { "name": "Échange", "category": "trainer", "regulationMark": "J", "quantity": 4 },
+    { "name": "Master Ball", "category": "ace_spec", "regulationMark": "I", "quantity": 1 },
+    { "name": "Énergie Électrique", "category": "basic_energy", "quantity": 20 }
+  ]
+}

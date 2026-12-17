@@ -1,0 +1,15 @@
+{
+  "Nosferapti de la Team Rocket": { "category": "basic_pokemon", "stage": "Basic", "regulationMark": "I" },
+  "Nosferalto de la Team Rocket": { "category": "evolution", "stage": "Stage 1", "evolvesFrom": "Nosferapti de la Team Rocket", "regulationMark": "I" },
+  "Magnéti": { "category": "basic_pokemon", "stage": "Basic", "regulationMark": "H" },
+  "Magnéton": { "category": "evolution", "stage": "Stage 1", "evolvesFrom": "Magnéti", "regulationMark": "H" },
+  "Magnézone": { "category": "evolution", "stage": "Stage 2", "evolvesFrom": "Magnéton", "regulationMark": "H" },
+  "Recherches Professorales": { "category": "trainer", "regulationMark": "G" },
+  "Hyper Ball": { "category": "trainer", "regulationMark": "G" },
+  "Ordres du Boss": { "category": "trainer", "regulationMark": "H" },
+  "Super Ball": { "category": "trainer", "regulationMark": "J" },
+  "Potion": { "category": "trainer", "regulationMark": "I" },
+  "Échange": { "category": "trainer", "regulationMark": "J" },
+  "Master Ball": { "category": "ace_spec", "regulationMark": "I" },
+  "Énergie Électrique": { "category": "basic_energy" }
+}

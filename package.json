@@ -12,6 +12,6 @@
     "decklists:check": "node checkDecklist.js"
   },
   "devDependencies": {
-    "vitest": "^2.1.8"
+    "vitest": "^4.1.11"
   }
 }
